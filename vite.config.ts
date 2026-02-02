@@ -5,10 +5,11 @@ import { defineConfig } from 'vite';
 export default defineConfig({
 	plugins: [tailwindcss(), sveltekit()],
 	server: {
-		port: 5100, // Change this to your assigned port
+		port: 5050, // 3it.services.templates admin
+		strictPort: true,
 		proxy: {
 			'/api': {
-				target: 'http://localhost:7100', // Change to your backend port
+				target: 'http://localhost:7050', // 3it.services.templates backend
 				changeOrigin: true
 			}
 		}
