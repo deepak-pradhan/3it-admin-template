@@ -1,0 +1,158 @@
+@import 'tailwindcss';
+
+@theme {
+	/* Colors */
+	--color-primary: #3b82f6;
+	--color-primary-hover: #2563eb;
+	--color-secondary: #6b7280;
+	--color-accent: #10b981;
+	--color-danger: #ef4444;
+	--color-warning: #f59e0b;
+
+	/* Background */
+	--color-bg-dark: #0a0a0f;
+	--color-bg-card: rgba(255, 255, 255, 0.05);
+	--color-bg-card-hover: rgba(255, 255, 255, 0.08);
+
+	/* Text */
+	--color-text-primary: #ffffff;
+	--color-text-secondary: #9ca3af;
+	--color-text-muted: #6b7280;
+
+	/* Borders */
+	--color-border: rgba(255, 255, 255, 0.1);
+	--color-border-hover: rgba(255, 255, 255, 0.2);
+
+	/* Glass effect */
+	--glass-bg: rgba(255, 255, 255, 0.05);
+	--glass-border: rgba(255, 255, 255, 0.1);
+	--glass-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+}
+
+/* Base styles */
+body {
+	background: linear-gradient(135deg, #0a0a0f 0%, #1a1a2e 50%, #0a0a0f 100%);
+	min-height: 100vh;
+	color: var(--color-text-primary);
+	font-family:
+		'Inter',
+		-apple-system,
+		BlinkMacSystemFont,
+		'Segoe UI',
+		Roboto,
+		sans-serif;
+}
+
+/* Glass card component */
+.glass-card {
+	background: var(--glass-bg);
+	backdrop-filter: blur(20px);
+	-webkit-backdrop-filter: blur(20px);
+	border: 1px solid var(--glass-border);
+	border-radius: 1rem;
+	box-shadow: var(--glass-shadow);
+}
+
+.glass-card:hover {
+	background: var(--color-bg-card-hover);
+	border-color: var(--color-border-hover);
+}
+
+/* Scrollbar styling */
+::-webkit-scrollbar {
+	width: 8px;
+	height: 8px;
+}
+
+::-webkit-scrollbar-track {
+	background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+	background: rgba(255, 255, 255, 0.2);
+	border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+	background: rgba(255, 255, 255, 0.3);
+}
+
+/* Input styles */
+input,
+select,
+textarea {
+	background: rgba(255, 255, 255, 0.05);
+	border: 1px solid var(--color-border);
+	border-radius: 0.5rem;
+	padding: 0.5rem 1rem;
+	color: var(--color-text-primary);
+	transition: all 0.2s ease;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+	outline: none;
+	border-color: var(--color-primary);
+	box-shadow: 0 0 0 2px rgba(59, 130, 246, 0.2);
+}
+
+/* Button styles */
+.btn {
+	padding: 0.5rem 1rem;
+	border-radius: 0.5rem;
+	font-weight: 500;
+	transition: all 0.2s ease;
+	cursor: pointer;
+}
+
+.btn-primary {
+	background: var(--color-primary);
+	color: white;
+}
+
+.btn-primary:hover {
+	background: var(--color-primary-hover);
+}
+
+.btn-secondary {
+	background: rgba(255, 255, 255, 0.1);
+	color: var(--color-text-primary);
+	border: 1px solid var(--color-border);
+}
+
+.btn-secondary:hover {
+	background: rgba(255, 255, 255, 0.15);
+}
+
+.btn-danger {
+	background: var(--color-danger);
+	color: white;
+}
+
+.btn-danger:hover {
+	background: #dc2626;
+}
+
+/* Table styles */
+table {
+	width: 100%;
+	border-collapse: collapse;
+}
+
+th {
+	text-align: left;
+	padding: 0.75rem 1rem;
+	color: var(--color-text-secondary);
+	font-weight: 500;
+	border-bottom: 1px solid var(--color-border);
+}
+
+td {
+	padding: 0.75rem 1rem;
+	border-bottom: 1px solid var(--color-border);
+}
+
+tr:hover td {
+	background: rgba(255, 255, 255, 0.02);
+}
